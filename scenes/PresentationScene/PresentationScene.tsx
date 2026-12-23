@@ -7,6 +7,7 @@ import { useOrganizations } from '@/hooks/useOrganizations';
 import {
   BlobBackdrop,
   ClosingSlide,
+  HexagonBackdrop,
   PartnersSlide,
   SponsorsSlide,
   WelcomeSlide,
@@ -67,6 +68,7 @@ export const PresentationScene = ({
       className="fixed inset-0 z-[60] overflow-hidden bg-[hsl(214_54%_5%)] text-white [&:fullscreen]:cursor-none"
     >
       <BlobBackdrop />
+      <HexagonBackdrop step={step} />
       {slides.map((slide, index) => (
         <div
           key={slide.id}
