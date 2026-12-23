@@ -5,11 +5,10 @@ import { useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useOrganizations } from '@/hooks/useOrganizations';
 import {
-  BlobBackdrop,
   ClosingSlide,
-  HexagonBackdrop,
   PartnersSlide,
   SponsorsSlide,
+  StreetMapBackdrop,
   WelcomeSlide,
 } from './components';
 
@@ -67,8 +66,7 @@ export const PresentationScene = ({
       aria-label="Event presentation"
       className="fixed inset-0 z-[60] overflow-hidden bg-[hsl(214_54%_5%)] text-white [&:fullscreen]:cursor-none"
     >
-      <BlobBackdrop />
-      <HexagonBackdrop step={step} />
+      <StreetMapBackdrop step={step} />
       {slides.map((slide, index) => (
         <div
           key={slide.id}
