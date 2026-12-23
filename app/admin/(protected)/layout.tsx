@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { signOut } from '@/auth';
 import { Button } from '@/components/ui/button';
@@ -27,6 +28,9 @@ export default async function AdminLayout({ children }: { children: ReactNode })
           <p className="text-sm text-gray-500 dark:text-gray-400">HackRegina event management</p>
         </div>
         <div className="flex items-center gap-3">
+          <Button asChild variant="outline" size="sm">
+            <Link href={routes.admin.present()}>Present</Link>
+          </Button>
           {image && <Image src={image} alt="" width={32} height={32} className="rounded-full" />}
           <span className="text-sm text-gray-700 dark:text-gray-300">{name}</span>
           <form action={signOutAction}>

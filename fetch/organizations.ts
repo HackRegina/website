@@ -227,7 +227,7 @@ const fetchGitHubSponsorsCached = unstable_cache(
     return { active, past };
   },
   ['github-sponsors-hackregina-v5'],
-  { revalidate: 3600, tags: ['github-sponsors'] },
+  { revalidate: 60, tags: ['github-sponsors'] },
 );
 
 const fetchGitHubSponsors = async (): Promise<{

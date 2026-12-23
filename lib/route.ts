@@ -5,6 +5,7 @@ export const routes = {
     dashboard: () => '/admin',
     event: (id: string) => `/admin/events/${id}`,
     login: () => '/admin/login',
+    present: () => '/admin/present',
   },
   techmap: {
     list: () => '/techmap',
