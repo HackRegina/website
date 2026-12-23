@@ -10,16 +10,18 @@ export const ClosingSlide = () => (
       height={175}
       className="h-auto w-[50vw]"
     />
-    <div className="flex gap-[3vw] [&>svg]:size-[3.6vw]">
+    <div className="flex gap-[3vw] text-primary-300 [&>svg]:size-[3.6vw]">
       <Facebook />
       <Twitter />
       <Instagram />
       <Slack />
       <Github />
     </div>
-    <div className="text-[2.6vw] leading-snug">
+    <div className="flex flex-col items-center gap-[3vh] text-[2.6vw] leading-snug">
       <p>@HackRegina</p>
-      <p>www.HackRegina.com</p>
+      <p className="rounded-full bg-primary-700 px-[3vw] py-[1vw] font-semibold">
+        www.HackRegina.com
+      </p>
     </div>
   </>
 );

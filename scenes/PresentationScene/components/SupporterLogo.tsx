@@ -22,7 +22,7 @@ export const SupporterLogo = ({
     );
   }
   return (
-    <div className="flex items-center gap-[1.5vw] text-[2.6vw]">
+    <div className="flex items-center gap-[1.5vw] text-[2.6vw] font-semibold">
       {avatarUrl && (
         <Image
           src={avatarUrl}

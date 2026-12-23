@@ -18,7 +18,7 @@ export const WelcomeSlide = ({
     />
     {wifiNetwork && (
       <div className="text-[2.6vw] leading-snug">
-        <p>Wifi</p>
+        <p className="font-semibold text-primary-300">Wifi</p>
         <p>{wifiPassword ? `${wifiNetwork} / ${wifiPassword}` : wifiNetwork}</p>
       </div>
     )}

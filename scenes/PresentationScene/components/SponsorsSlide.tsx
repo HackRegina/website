@@ -1,5 +1,6 @@
 import type { ISponsor } from '@/fetch/organizations';
 import { TIER_ORDER } from '@/scenes/components/SponsorSections/constants';
+import { SlideHeading } from './SlideHeading';
 import { SupporterLogo } from './SupporterLogo';
 
 export const SponsorsSlide = ({ sponsors }: { sponsors: ISponsor[] }) => {
@@ -9,7 +10,7 @@ export const SponsorsSlide = ({ sponsors }: { sponsors: ISponsor[] }) => {
 
   return (
     <>
-      <h2 className="text-[4.8vw] leading-none">Our Sponsors</h2>
+      <SlideHeading>Our Sponsors</SlideHeading>
       {organizations.length > 0 && (
         <div className="flex flex-wrap items-center justify-center gap-x-[8vw] gap-y-[5vh]">
           {organizations.map((s) => (
@@ -18,7 +19,7 @@ export const SponsorsSlide = ({ sponsors }: { sponsors: ISponsor[] }) => {
         </div>
       )}
       {individuals.length > 0 && (
-        <ul className="flex max-w-[70vw] flex-wrap justify-center gap-x-[3vw] text-[2.4vw] leading-snug">
+        <ul className="flex max-w-[70vw] flex-wrap justify-center gap-x-[3vw] text-[2.4vw] font-medium leading-snug">
           {individuals.map((s) => (
             <li key={s.name} className="whitespace-nowrap">
               {s.name}
